@@ -1,0 +1,11 @@
+nonveg name~priece
+chicken biryani~300
+butter chicken~300
+mutton curry~490
+panner tikka egg roll~80
+spinch prawns~280
+fishcurry~200
+chicken manchuriyan~100
+tandoori chicken~300
+dal ghost~349
+egglurma~100
